@@ -1,0 +1,18 @@
+{
+  "protocol": "life-os-link/v1",
+  "exports": [
+    {
+      "network": "life_os",
+      "front_man": "life_os_assistant",
+      "aliases": [
+        "life_os",
+        "life_os_assistant"
+      ],
+      "url": "life_os"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

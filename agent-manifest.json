@@ -1,0 +1,79 @@
+{
+  "brand": "Ask Life OS",
+  "networks": [
+    {
+      "name": "life_os",
+      "front_man": "life_os_assistant",
+      "hocon": "./life_os.network.json",
+      "description": "Today's Off*Script mission, soul question, adventures, Word of the Month, edition catalog, and done/skip check-in.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "What is today's mission?",
+        "What is the Word of the Month?",
+        "How much is the print monthly?",
+        "Mark today done.",
+        "Can you take my card payment in chat?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only. No partner networks initially."
+  },
+  "agent_mcp": {
+    "protocol": "life-os-agent-mcp/v1",
+    "network": "life_os",
+    "front_man": "life_os_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#FF007A"
+  },
+  "linking": {
+    "protocol": "life-os-link/v1",
+    "exports": [
+      {
+        "network": "life_os",
+        "front_man": "life_os_assistant",
+        "aliases": [
+          "life_os",
+          "life_os_assistant"
+        ],
+        "url": "life_os"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_today",
+      "get_catalog",
+      "get_streak",
+      "checkin"
+    ]
+  }
+}

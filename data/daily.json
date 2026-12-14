@@ -1,0 +1,2095 @@
+{
+  "_meta": {
+    "description": "Life OS: Off*Script daily mission content for the agent endpoint (GET /api/today). Extracted verbatim from the book daily pages; nothing invented.",
+    "extracted": "2026-12-14",
+    "range": "2026-12-01..2027-01-31",
+    "count": 62,
+    "schema": {
+      "date": "YYYY-MM-DD",
+      "title": "unofficial holiday name",
+      "mission": "book tagline under the holiday title (the day's claim)",
+      "doFirst": "adventures[0] — book instruction: 'Do the first one'",
+      "soulQuestion": "soulQuestions[0]",
+      "soulQuestions": "WHO IS THIS SOUL? — both prompts",
+      "adventures": "DAILY LIVING ADVENTURES — both prompts",
+      "word": "Word/theme of the month",
+      "colors": "month colors; hex sampled from the PDF daily-page bands (see gaps)",
+      "note": "optional on-page side note (Dec 14-25 countdown; Jan 1 Mardi Gras box)",
+      "source": "book file + PDF page"
+    },
+    "sources": [
+      "Dec 2026: ~/workspace/your_files/2026-11-11-December-2026-M12-FINISHED.pdf (100pp) — daily pages pp16-84 even; word DO, hibiscus pink + Hunter Green",
+      "Jan 2027: ~/workspace/your_files/2026-12-01-January-2027-FIXED-Digital.pdf (100pp) — daily pages pp16-84 even; word UNRAVEL (Word for the Month p15), pink/teal/navy",
+      "Cross-checks: Jan titles match app src/data/january2027Daily.ts 31/31; Dec titles match your_files/2026-12-01-Daily-Quests-Dec1-Jan15-Chunks.md 31/31"
+    ],
+    "gaps": [
+      "App src/data/holidays.ts was NOT used for Dec/Jan daily content: its Dec entries and most Jan entries are generic real-holiday filler (e.g. Dec 12 National Poinsettia Day) that do not match the books; only Jan 1-4, 6, 13, 20 exist there as CORE entries, and Jan 13's tagline there adds 'Laugh.' which the book does not have.",
+      "themes.ts December (RECKLESS) is the Dec 2027 Khaos month, not Dec 2026 (DO) — not used. Likewise 2026-11-30-December-2026-Standalone-Rebuilt-v2.pdf is RECKLESS/Chaos Year content despite its filename — not used.",
+      "Color hexes are pixel-sampled from rendered PDF pages (Dec p16 band #2F6B39/#EE1355; Jan p16 #EA4798/#03224F, p24 teal-led #007D7A), not from a brand spec; Dec divider pink samples differently (#DE4B97). Jan band lead alternates pink/teal every 8 days per book spec — colors list is month-level, not per-day lead.",
+      "No anchorQuestion/meaning fields: the books have no separate anchor question or meaning paragraph (those exist only in holidays.ts filler). soulQuestions are the book's WHO IS THIS SOUL? prompts.",
+      "Bringings (Launch/Orbit/Landing) pages, weekly check-ins, quizzes and money maps not extracted — blank/planning pages, not daily mission content.",
+      "Feb-Apr 2027 not in this file (task scope Dec+Jan); no content past 2027-01-31 here."
+    ]
+  },
+  "days": [
+    {
+      "date": "2026-12-01",
+      "edition": "2026•M12•December",
+      "title": "Weather Hypothesis Day",
+      "mission": "Bet on one red apple's crunch before you bite, then let the bite argue back.",
+      "doFirst": "Step outside, study one cloud for sixty seconds, then bite a red apple and grade your forecast.",
+      "soulQuestion": "Which forecast would you defend on Weather Hypothesis Day, even if one red apple proved you wrong?",
+      "soulQuestions": [
+        "Which forecast would you defend on Weather Hypothesis Day, even if one red apple proved you wrong?",
+        "If your gut called the apple's sweetness before the first bite, what would you still want to check?"
+      ],
+      "adventures": [
+        "Step outside, study one cloud for sixty seconds, then bite a red apple and grade your forecast.",
+        "Text a friend your boldest apple prediction and leave their reply unopened for an hour."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 16
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "edition": "2026•M12•December",
+      "title": "Unnecessary Diagram Day Three",
+      "mission": "Draw a gloriously pointless chart for one mutt's mixed-up pedigree.",
+      "doFirst": "Sketch a flowchart for one mutt with six decision diamonds and no final step.",
+      "soulQuestion": "What mixed-up mutt of a habit deserves a diagram too elaborate to be a joke?",
+      "soulQuestions": [
+        "What mixed-up mutt of a habit deserves a diagram too elaborate to be a joke?",
+        "Pick one unpapered mutt-part of your day and admit why charting it feels weirdly satisfying, then stop there."
+      ],
+      "adventures": [
+        "Sketch a flowchart for one mutt with six decision diamonds and no final step.",
+        "Label your mutt's pedigree like a museum map for Unnecessary Diagram Day Three, then hide the key."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 18
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "edition": "2026•M12•December",
+      "title": "Three-Point Turn Day Two",
+      "mission": "Reverse, swing, straighten — change direction on the way to the pie that means home.",
+      "doFirst": "Drive or walk one block, reverse your route, and finish facing the pie shop without explaining why.",
+      "soulQuestion": "Where in your life are you idling instead of attempting a Three-Point Turn Day Two, and what pie waits at the turn?",
+      "soulQuestions": [
+        "Where in your life are you idling instead of attempting a Three-Point Turn Day Two, and what pie waits at the turn?",
+        "Name the U-turn you keep postponing because the first move looks clumsy, then name the pie it leads to."
+      ],
+      "adventures": [
+        "Drive or walk one block, reverse your route, and finish facing the pie shop without explaining why.",
+        "Do a literal three-point turn in an empty lot, then drive off toward pie before anyone asks what it meant."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 22
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "edition": "2026•M12•December",
+      "title": "Public Footnote Day Four",
+      "mission": "Scribble the small print for the cookie you stole, then post it where strangers can read it.",
+      "doFirst": "Write a one-line footnote on a sticky note for Public Footnote Day Four, then post it with no name on it, cookie in hand.",
+      "soulQuestion": "What tiny truth about one cookie belongs in the margin rather than the headline, still unspoken?",
+      "soulQuestions": [
+        "What tiny truth about one cookie belongs in the margin rather than the headline, still unspoken?",
+        "Choose one boast you made this week and append the honest asterisk it needed, then leave it hanging, cookie crumbs and all."
+      ],
+      "adventures": [
+        "Write a one-line footnote on a sticky note for Public Footnote Day Four, then post it with no name on it, cookie in hand.",
+        "Photograph one cookie, then caption it with the footnote the bakery forgot to add."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 24
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "edition": "2026•M12•December",
+      "title": "Almost-Local Legend Day Two",
+      "mission": "Invent the almost-true tale of the fanciest chocolate cake your block ever saw.",
+      "doFirst": "Tell a cashier a tall-but-kind tale about your street's fanciest cake and leave before they can verify it.",
+      "soulQuestion": "Which neighbor could become an Almost-Local Legend Day Two if one fancy cake story got exaggerated just once?",
+      "soulQuestions": [
+        "Which neighbor could become an Almost-Local Legend Day Two if one fancy cake story got exaggerated just once?",
+        "Admit the small feat you want strangers to whisper about, and refuse to say whether the fancy cake happened."
+      ],
+      "adventures": [
+        "Tell a cashier a tall-but-kind tale about your street's fanciest cake and leave before they can verify it.",
+        "Chalk a plaque for your block's imaginary cake hero on the sidewalk tonight, with no name attached."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 26
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "edition": "2026•M12•December",
+      "title": "Temporary Guide Day Two",
+      "mission": "Lead someone to the coldest soup in town for an hour, then hand the map back and vanish.",
+      "doFirst": "Give a stranger directions to cold soup with one invented landmark for Temporary Guide Day Two, then vanish mid-tour.",
+      "soulQuestion": "Who would you happily steer for one afternoon, and where would you refuse to go with them, cold soup in tow?",
+      "soulQuestions": [
+        "Who would you happily steer for one afternoon, and where would you refuse to go with them, cold soup in tow?",
+        "What place do you know well enough to narrate without checking your phone, and what cold soup would you skip there?"
+      ],
+      "adventures": [
+        "Give a stranger directions to cold soup with one invented landmark for Temporary Guide Day Two, then vanish mid-tour.",
+        "Walk a friend through your favorite shortcut while narrating it like a tour, then end at the cold soup."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 28
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "edition": "2026•M12•December",
+      "title": "Quiet Reframe Day Two",
+      "mission": "Rename one sour moment in a softer voice and watch it dissolve like sugar clouds.",
+      "doFirst": "Rewrite one text you already sent, kinder and shorter, and keep both versions without sending the pink one.",
+      "soulQuestion": "What single word, swapped quietly, would change how you remember this morning, and which pink cloud scares you?",
+      "soulQuestions": [
+        "What single word, swapped quietly, would change how you remember this morning, and which pink cloud scares you?",
+        "Hold today's most annoying moment up to different light for Quiet Reframe Day Two, and leave it unrenamed, still pink."
+      ],
+      "adventures": [
+        "Rewrite one text you already sent, kinder and shorter, and keep both versions without sending the pink one.",
+        "Move one pink object in your room six inches and let the room feel new, without telling . anyone why."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 30
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "edition": "2026•M12•December",
+      "title": "Unusual Refreshment Day Two",
+      "mission": "Sip something you would never order beside a brownie you would never share.",
+      "doFirst": "Mix two fridge leftovers into a drink, taste it beside a brownie, and rate it out loud without revealing the recipe.",
+      "soulQuestion": "Which brownie flavor scares you slightly, and what does that fear keep that you have not tasted?",
+      "soulQuestions": [
+        "Which brownie flavor scares you slightly, and what does that fear keep that you have not tasted?",
+        "When did a strange drink become a story you still tell at tables, minus the ending, brownie crumbs on the page?"
+      ],
+      "adventures": [
+        "Mix two fridge leftovers into a drink, taste it beside a brownie, and rate it out loud without revealing the recipe.",
+        "Order the weirdest drink on the menu for Unusual Refreshment Day Two, sip it boldly beside a brownie, and keep your rating secret."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 32
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "edition": "2026•M12•December",
+      "title": "Streetlight Census Day Two",
+      "mission": "Count the lights that guard your street after dark, then thank one with a flaky pastry.",
+      "doFirst": "Walk one block after dusk and tally every glowing light for Streetlight Census Day Two, then lose the count over pastry.",
+      "soulQuestion": "Which corner feels calmest at night, and what earns that feeling that you cannot name, layers and all?",
+      "soulQuestions": [
+        "Which corner feels calmest at night, and what earns that feeling that you cannot name, layers and all?",
+        "If every streetlight kept a secret, which one would you ask first, and what buttery layer would you never ask about?"
+      ],
+      "adventures": [
+        "Walk one block after dusk and tally every glowing light for Streetlight Census Day Two, then lose the count over pastry.",
+        "Photograph the crookedest lamppost you find and give it a formal title, with no explanation attached, pastry in hand."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 34
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "edition": "2026•M12•December",
+      "title": "Better Boundary Day Two",
+      "mission": "Draw one clean line today and guard it without explaining yourself twice, cold drink in hand.",
+      "doFirst": "Say no to one invitation today, kindly and without offering a backup excuse, then keep the evening unwritten, lager or not.",
+      "soulQuestion": "What request would you decline if guilt stopped voting on your decisions, and what cold standard would you keep?",
+      "soulQuestions": [
+        "What request would you decline if guilt stopped voting on your decisions, and what cold standard would you keep?",
+        "Whose access to your time needs a smaller gate for Better Boundary Day Two, and what stays outside it, crisp and cold?"
+      ],
+      "adventures": [
+        "Say no to one invitation today, kindly and without offering a backup excuse, then keep the evening unwritten, lager or not.",
+        "Lock your phone in another room for one hour and guard the quiet, without checking what you missed, cold drink waiting."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 38
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "edition": "2026•M12•December",
+      "title": "Unclaimed Rhythm Day Two",
+      "mission": "Steal a beat nobody owns and drum it on a pasta ring until your feet join in.",
+      "doFirst": "Tap a beat on a pasta ring for Unclaimed Rhythm Day Two, record it, loop it twice, and keep it anonymous.",
+      "soulQuestion": "What rhythm lives in your body when nobody is watching you move, and what ring does it circle?",
+      "soulQuestions": [
+        "What rhythm lives in your body when nobody is watching you move, and what ring does it circle?",
+        "Which song would your hips pick if your brain stopped auditioning tracks, and why would you hide it in pasta?"
+      ],
+      "adventures": [
+        "Tap a beat on a pasta ring for Unclaimed Rhythm Day Two, record it, loop it twice, and keep it anonymous.",
+        "Sing a tune you just invented while walking and teach it to someone, minus the last three notes, wreath in hand."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 40
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "edition": "2026•M12•December",
+      "title": "Twelve-Second Mystery Day",
+      "mission": "Stare at one red flower for twelve seconds until it turns suspicious.",
+      "doFirst": "Set a twelve-second timer, study the nearest red flower, and list three odd details without solving any of them.",
+      "soulQuestion": "What could you notice in one red flower in twelve seconds that an hour would have missed?",
+      "soulQuestions": [
+        "What could you notice in one red flower in twelve seconds that an hour would have missed?",
+        "If a stranger vanished mid-sentence, what detail would you remember about them, and what red petal would you invent?"
+      ],
+      "adventures": [
+        "Set a twelve-second timer, study the nearest red flower, and list three odd details without solving any of them.",
+        "Hide one small red flower in plain sight for Twelve-Second Mystery Day and time its discovery, without telling anyone."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 42
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "2026•M12•December",
+      "title": "Sidewalk Fiction Day Two",
+      "mission": "Let the pavement tell a lie so good that walkers slow down, cocoa in hand, to read it.",
+      "doFirst": "Chalk one cocoa-stained sentence of fiction on the sidewalk for Sidewalk Fiction Day Two, and leave it mid-story.",
+      "soulQuestion": "Whose footprints would you follow if the sidewalk started narrating their day over warm cocoa, and where would you stop?",
+      "soulQuestions": [
+        "Whose footprints would you follow if the sidewalk started narrating their day over warm cocoa, and where would you stop?",
+        "What story does your street tell strangers before you ever say hello, and what warm cocoa part does it leave out?"
+      ],
+      "adventures": [
+        "Chalk one cocoa-stained sentence of fiction on the sidewalk for Sidewalk Fiction Day Two, and leave it mid-story.",
+        "Invent backstories for three parked cars over cocoa and whisper the best one aloud, keeping the worst one to yourself."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 44
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "edition": "2026•M12•December",
+      "title": "Public Still Life Day Two",
+      "mission": "Arrange three found objects on a bench and let strangers mistake them for a fish stew story.",
+      "doFirst": "Arrange three found objects on a bench for Public Still Life Day Two and photograph them like a stew that tells a story.",
+      "soulQuestion": "Which ordinary object earns a pedestal once you stop rushing past it, and what stew story would its label hide?",
+      "soulQuestions": [
+        "Which ordinary object earns a pedestal once you stop rushing past it, and what stew story would its label hide?",
+        "What would you place in a shop window if the display told your stew story, minus the part you polish?"
+      ],
+      "adventures": [
+        "Arrange three found objects on a bench for Public Still Life Day Two and photograph them like a stew that tells a story.",
+        "Balance a cup, a key, and a leaf into a tiny public sculpture beside a stew pot, and leave it for a stranger."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 46
+      },
+      "note": "12 Days of Christmas — Day 1: a partridge in a pear tree"
+    },
+    {
+      "date": "2026-12-15",
+      "edition": "2026•M12•December",
+      "title": "Unlikely Ambassador Day Two",
+      "mission": "Send the least obvious person to deliver your boldest message today, cupcake in hand.",
+      "doFirst": "Ask the shyest person you know to deliver your silliest announcement today over a cupcake, and refuse to rehearse it.",
+      "soulQuestion": "Who would speak for you if your usual spokesperson suddenly lost their voice, and what cupcake would they get wrong?",
+      "soulQuestions": [
+        "Who would speak for you if your usual spokesperson suddenly lost their voice, and what cupcake would they get wrong?",
+        "What message deserves a messenger nobody would ever predict, and why would you never hand-deliver it with a cupcake?"
+      ],
+      "adventures": [
+        "Ask the shyest person you know to deliver your silliest announcement today over a cupcake, and refuse to rehearse it.",
+        "Appoint your pet, plant, or cupcake as ambassador for Unlikely Ambassador Day Two, with no speech prepared."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 48
+      },
+      "note": "12 Days of Christmas — Day 2: two turtle doves"
+    },
+    {
+      "date": "2026-12-16",
+      "edition": "2026•M12•December",
+      "title": "One-Sentence Notice Day Two",
+      "mission": "Say the whole thing in one sentence, then dip it in chocolate and pin it where it counts.",
+      "doFirst": "Write your day's biggest news in exactly one sentence on an index card, then dip the card in chocolate and pocket it.",
+      "soulQuestion": "What truth have you been padding with paragraphs that needs one chocolate-covered sentence, and what would it omit?",
+      "soulQuestions": [
+        "What truth have you been padding with paragraphs that needs one chocolate-covered sentence, and what would it omit?",
+        "If only one sentence of yours survived tonight, which one earns the slot, and which chocolate-covered one would you burn?"
+      ],
+      "adventures": [
+        "Write your day's biggest news in exactly one sentence on an index card, then dip the card in chocolate and pocket it.",
+        "Post a chocolate-covered one-sentence notice on your fridge for One-Sentence Notice Day Two, gloriously unclear and nameless."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 50
+      },
+      "note": "12 Days of Christmas — Day 3: three French hens"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "2026•M12•December",
+      "title": "Accidental Museum Day Two",
+      "mission": "Line up your junk like treasure, charge admission in compliments, and let patience turn sap to gold.",
+      "doFirst": "Arrange five random objects on a shelf as an Accidental Museum Day Two exhibit, with one label blank and sticky.",
+      "soulQuestion": "Which forgotten object in your home deserves a glass case and a label, and what slow gold would the label skip?",
+      "soulQuestions": [
+        "Which forgotten object in your home deserves a glass case and a label, and what slow gold would the label skip?",
+        "What would visitors learn about you from the drawer you never open, and what sticky gold would they misread?"
+      ],
+      "adventures": [
+        "Arrange five random objects on a shelf as an Accidental Museum Day Two exhibit, with one label blank and sticky.",
+        "Give a guided tour of your fridge shelf like a museum curator, and end the tour at the sticky syrup bottle."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 54
+      },
+      "note": "12 Days of Christmas — Day 4: four calling birds"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "2026•M12•December",
+      "title": "Unusual Silence Day Two",
+      "mission": "Wear your ugliest sweater and let one conversation go quiet to hear what fills the gap.",
+      "doFirst": "Sit in your parked car for three silent minutes in your ugliest sweater for Unusual Silence Day Two, then drive off wordless.",
+      "soulQuestion": "When does silence feel like kindness to you, and when does it sting too much to name under an ugly sweater?",
+      "soulQuestions": [
+        "When does silence feel like kindness to you, and when does it sting too much to name under an ugly sweater?",
+        "What have you been avoiding saying that silence keeps saying for you, while your ugly sweater says nothing?"
+      ],
+      "adventures": [
+        "Sit in your parked car for three silent minutes in your ugliest sweater for Unusual Silence Day Two, then drive off wordless.",
+        "Mute every notification for one hour in your ugliest sweater and write what the quiet delivers, without reading it back."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 56
+      },
+      "note": "12 Days of Christmas — Day 5: five golden rings"
+    },
+    {
+      "date": "2026-12-19",
+      "edition": "2026•M12•December",
+      "title": "Borrowed Color Day Two",
+      "mission": "Wear a borrowed color and eat an oatmeal muffin warm while nobody watches the crumbs.",
+      "doFirst": "Wear one oatmeal-colored item for Borrowed Color Day Two and photograph it, without explaining the choice.",
+      "soulQuestion": "Which muffin color feels most unlike you, and what part of you wants it without knowing why?",
+      "soulQuestions": [
+        "Which muffin color feels most unlike you, and what part of you wants it without knowing why?",
+        "If you borrowed a stranger's favorite muffin color for a day, whose would you take, and would you return it?"
+      ],
+      "adventures": [
+        "Wear one oatmeal-colored item for Borrowed Color Day Two and photograph it, without explaining the choice.",
+        "Paint one fingernail an oatmeal shade and let people ask about it, without ever answering them."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 58
+      },
+      "note": "12 Days of Christmas — Day 6: six geese a-laying"
+    },
+    {
+      "date": "2026-12-20",
+      "edition": "2026•M12•December",
+      "title": "Solstice Side Note Day Two",
+      "mission": "Scribble a side note on the year's darkest day and let it glow beside a fruit pitcher.",
+      "doFirst": "Light one candle at dusk and write a side note for Solstice Side Note Day Two, then pocket the note beside the pitcher.",
+      "soulQuestion": "What small light have you been ignoring while watching the dark grow, and what fruit would it reveal if you looked?",
+      "soulQuestions": [
+        "What small light have you been ignoring while watching the dark grow, and what fruit would it reveal if you looked?",
+        "If the longest dark handed you a margin, what fruit would you scribble there, and what would you cross out?"
+      ],
+      "adventures": [
+        "Light one candle at dusk and write a side note for Solstice Side Note Day Two, then pocket the note beside the pitcher.",
+        "Step outside at nightfall with a fruit pitcher, face the dark sky, and whisper one aside nobody hears completely."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 60
+      },
+      "note": "12 Days of Christmas — Day 7: seven swans a-swimming"
+    },
+    {
+      "date": "2026-12-21",
+      "edition": "2026•M12•December",
+      "title": "Longest-Night Footnote Day",
+      "mission": "Stay up with the longest night and footnote its crunch, salty and crisp.",
+      "doFirst": "Stay awake one extra hour tonight and log every crunch the dark makes, without naming a single one.",
+      "soulQuestion": "What truth only arrives after midnight when the house finally stops talking, and what crunch does it whisper?",
+      "soulQuestions": [
+        "What truth only arrives after midnight when the house finally stops talking, and what crunch does it whisper?",
+        "Which night habit of yours would you defend at two in the morning without . blinking, and what crispy bite would you defend with it?"
+      ],
+      "adventures": [
+        "Stay awake one extra hour tonight and log every crunch the dark makes, without naming a single one.",
+        "Write tonight's first secret in the margin for Longest-Night Footnote Day, and leave the second one blank beside the shrimp."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 62
+      },
+      "note": "12 Days of Christmas — Day 8: eight maids a-milking"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "2026•M12•December",
+      "title": "Nearby Elsewhere Day Three",
+      "mission": "Turn the nearest block into foreign soil with a loaf of bread that has a past.",
+      "doFirst": "Walk a street you avoid and photograph one foreign detail for Nearby Elsewhere Day Three, then keep walking toward bread with a past.",
+      "soulQuestion": "Where nearby have you never looked closely enough to call it yours, and what old loaf might be hiding there?",
+      "soulQuestions": [
+        "Where nearby have you never looked closely enough to call it yours, and what old loaf might be hiding there?",
+        "What would make your own street feel like somewhere you have never been, and what dense loaf would you lose there?"
+      ],
+      "adventures": [
+        "Walk a street you avoid and photograph one foreign detail for Nearby Elsewhere Day Three, then keep walking toward bread with a past.",
+        "Order bread with a past from the closest place you have never tried and eat it outside, without checking the menu first."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 64
+      },
+      "note": "12 Days of Christmas — Day 9: nine ladies dancing"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "2026•M12•December",
+      "title": "Unfinished Anthem Day Two",
+      "mission": "Sing the anthem you never finish, loudly, and stop before the chorus, spice cookie unnamed.",
+      "doFirst": "Sing one verse of your anthem for Unfinished Anthem Day Two, flaws included, into your phone, then eat the spice cookie.",
+      "soulQuestion": "Which song of yours stays unfinished because finishing it would end the feeling, and what unpronounceable name would it carry?",
+      "soulQuestions": [
+        "Which song of yours stays unfinished because finishing it would end the feeling, and what unpronounceable name would it carry?",
+        "What chorus do you hum when nobody can hear the missing words, and what spice are the words hiding?"
+      ],
+      "adventures": [
+        "Sing one verse of your anthem for Unfinished Anthem Day Two, flaws included, into your phone, then eat the spice cookie.",
+        "Hum the chorus of a song you love, then stop cold mid-note and pocket the rest, spice cookie in your pocket."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 66
+      },
+      "note": "12 Days of Christmas — Day 10: ten lords a-leaping"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "2026•M12•December",
+      "title": "Unnecessary Expedition Day Two",
+      "mission": "Take the long way to nowhere with a mug of eggnog and call the detour the destination.",
+      "doFirst": "Walk to the farthest mailbox on your street, then take a longer way home, eggnog in your thermos, without telling anyone.",
+      "soulQuestion": "What trip would you take if arrival stopped mattering and wandering counted, and what nutmeg would you turn back for?",
+      "soulQuestions": [
+        "What trip would you take if arrival stopped mattering and wandering counted, and what nutmeg would you turn back for?",
+        "When did a pointless detour deliver the best part of your day, and what creamy secret did you never find out?"
+      ],
+      "adventures": [
+        "Walk to the farthest mailbox on your street, then take a longer way home, eggnog in your thermos, without telling anyone.",
+        "Pack eggnog, pick a random direction, and walk ten minutes for Unnecessary Expedition Day Two, then pause anywhere."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 70
+      },
+      "note": "12 Days of Christmas — Day 11: eleven pipers piping"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "2026•M12•December",
+      "title": "Quiet Autonomy Day Two",
+      "mission": "Make one decision alone today inside a giving day, and skip the group chat entirely.",
+      "doFirst": "Spend one hour alone for Quiet Autonomy Day Two, doing exactly what you want, then give an hour away.",
+      "soulQuestion": "What choice becomes yours the moment you stop polling everyone around you, and what gift would you keep for yourself?",
+      "soulQuestions": [
+        "What choice becomes yours the moment you stop polling everyone around you, and what gift would you keep for yourself?",
+        "Whose permission have you been waiting for that you could simply skip, and what would you give yourself first?"
+      ],
+      "adventures": [
+        "Spend one hour alone for Quiet Autonomy Day Two, doing exactly what you want, then give an hour away.",
+        "Decline one plan today with a smile and keep the evening for yourself, then give one small gift away."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 72
+      },
+      "note": "12 Days of Christmas — Day 12: twelve drummers drumming"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "2026•M12•December",
+      "title": "Reverse Souvenir Day Three",
+      "mission": "Leave something behind for another stranger instead of taking one, candy cane hooked on a bench.",
+      "doFirst": "Hide a candy cane inside a library book for Reverse Souvenir Day Three, for whoever finds it, with no name on it.",
+      "soulQuestion": "What would you leave in a place if you knew a stranger would find it, and what striped thing would you keep back?",
+      "soulQuestions": [
+        "What would you leave in a place if you knew a stranger would find it, and what striped thing would you keep back?",
+        "Which memory of yours would make a better gift than any object, and what minty hook would you never give away?"
+      ],
+      "adventures": [
+        "Hide a candy cane inside a library book for Reverse Souvenir Day Three, for whoever finds it, with no name on it.",
+        "Leave a candy cane on a bench with a tiny note saying keep it, and slip away before anyone looks up."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 74
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "edition": "2026•M12•December",
+      "title": "Public Listening Day Two",
+      "mission": "Listen to the room like a spy with good manners, fruitcake jokes and all, notebook open.",
+      "doFirst": "Sit on a bench for ten minutes with fruitcake and transcribe sounds for Public Listening Day Two, without identifying a single voice.",
+      "soulQuestion": "Whose voice in public do you overhear and instantly want to follow, and what fruitcake joke would you ask them about?",
+      "soulQuestions": [
+        "Whose voice in public do you overhear and instantly want to follow, and what fruitcake joke would you ask them about?",
+        "What do strangers' conversations reveal about the city you think you know, and . what fruitcake joke do they never finish?"
+      ],
+      "adventures": [
+        "Sit on a bench for ten minutes with fruitcake and transcribe sounds for Public Listening Day Two, without identifying a single voice.",
+        "Eavesdrop on one café conversation about fruitcake, kindly, and steal a single sentence to carry, unsolved, in your pocket."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 76
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "edition": "2026•M12•December",
+      "title": "Unscheduled Lecture Day Two",
+      "mission": "Teach one surprising thing to whoever will stand still long enough, chocolate candy in hand.",
+      "doFirst": "Explain your weirdest skill to a friend in under ninety seconds flat, and stop before the best part, chocolate still unwrapped.",
+      "soulQuestion": "What are you secretly an expert on that no diploma would ever prove, and what chocolate lesson would your first class skip?",
+      "soulQuestions": [
+        "What are you secretly an expert on that no diploma would ever prove, and what chocolate lesson would your first class skip?",
+        "If you taught a five-minute class tonight, what would the title promise, and what truffle would the class withhold?"
+      ],
+      "adventures": [
+        "Explain your weirdest skill to a friend in under ninety seconds flat, and stop before the best part, chocolate still unwrapped.",
+        "Stand on a chair and deliver a one-minute lecture for Unscheduled Lecture Day Two, ending on a question, chocolate as the prize."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 78
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "edition": "2026•M12•December",
+      "title": "Almost-Map Day Three",
+      "mission": "Sketch your neighborhood from memory and let the wrong streets win, pepper pot on the stove.",
+      "doFirst": "Draw your block from memory for Almost-Map Day Three, wrong turns included, then fold it shut over pepper pot.",
+      "soulQuestion": "How wrong is your mental map of home, and which spicy error charms you too much to correct?",
+      "soulQuestions": [
+        "How wrong is your mental map of home, and which spicy error charms you too much to correct?",
+        "What landmark do you navigate by that no official map would ever mark, and what spicy soup would its real name be?"
+      ],
+      "adventures": [
+        "Draw your block from memory for Almost-Map Day Three, wrong turns included, then fold it shut over pepper pot.",
+        "Fold a paper map, mark an X somewhere new, and walk toward it without unfolding the rest, kick in your step."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 80
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "2026•M12•December",
+      "title": "December Addendum Day",
+      "mission": "Tack one last page onto December for the powder that does everything, and let it hang there crooked.",
+      "doFirst": "Write a postscript to your month on a fresh page and tape it up, with the last line r missing, powder on your fingers.",
+      "soulQuestion": "What belongs in the December Addendum Day postscript the month itself refused to hold, and what powder would it take to erase it?",
+      "soulQuestions": [
+        "What belongs in the December Addendum Day postscript the month itself refused to hold, and what powder would it take to erase it?",
+        "Which December moment deserves a postscript you were too busy to write, and what volcano would its first line hide?"
+      ],
+      "adventures": [
+        "Write a postscript to your month on a fresh page and tape it up, with the last line r missing, powder on your fingers.",
+        "Add one item to your December that the month almost forgot to include, and leave it unlabeled, powder that does everything."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 82
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "edition": "2026•M12•December",
+      "title": "Final Margin Day",
+      "mission": "Scribble in the last margin of the year and refuse to stay inside lines.",
+      "doFirst": "Write one confession in today's margin for Final Margin Day and underline it twice, . without signing your name.",
+      "soulQuestion": "Which skipped detail keeps asking for a margin note, and what would the note confess?",
+      "soulQuestions": [
+        "Which skipped detail keeps asking for a margin note, and what would the note confess?",
+        "Which rule did you break recently that you would break again gladly, and what would you set down in the margin to end it?"
+      ],
+      "adventures": [
+        "Write one confession in today's margin for Final Margin Day and underline it twice, . without signing your name.",
+        "Cross out one leftover resolution in the margin and replace it with a dare instead, then keep the dare from yourself."
+      ],
+      "word": "DO",
+      "colors": [
+        {
+          "name": "Hunter Green",
+          "hex": "#2F6B39"
+        },
+        {
+          "name": "hibiscus pink",
+          "hex": "#EE1355"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-11-11-December-2026-M12-FINISHED.pdf",
+        "page": 84
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Fresh Margin Day",
+      "mission": "Claim a small edge of your morning and mark it as newly yours.",
+      "doFirst": "Draw a tiny flag for Fresh Margin Day; plant it beside your breakfast and salute once.",
+      "soulQuestion": "Name who granted permission to claim Fresh Margin Day as ordinary.",
+      "soulQuestions": [
+        "Name who granted permission to claim Fresh Margin Day as ordinary.",
+        "Imagine Fresh Margin Day redrawn by someone with far less room to spare."
+      ],
+      "adventures": [
+        "Draw a tiny flag for Fresh Margin Day; plant it beside your breakfast and salute once.",
+        "Ask a willing companion to invent a rival flag for Fresh Margin Day; compare both designs."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 16
+      },
+      "note": "MARDI GRAS — FEBRUARY 9, 2027. Book New Orleans or Biloxi NOW. Mardi Gras is the first real doorway into accepting the khaos."
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Spare Key Day",
+      "mission": "Unlock a hidden voice by writing and trimming your own rough manifesto.",
+      "doFirst": "Use your non-dominant hand to write a three-line manifesto for Spare Key Day.",
+      "soulQuestion": "List every door Spare Key Day assumes you deserve to open.",
+      "soulQuestions": [
+        "List every door Spare Key Day assumes you deserve to open.",
+        "Consider whose key was never spare enough to matter on Spare Key Day."
+      ],
+      "adventures": [
+        "Use your non-dominant hand to write a three-line manifesto for Spare Key Day.",
+        "Read your manifesto aloud to an empty room; cut its strongest line for Spare Key Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 18
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Blue Hour Day",
+      "mission": "Hunt for ordinary blue things and grant them an exaggerated importance.",
+      "doFirst": "Photograph three blue objects that look more important than they are for Blue Hour Day.",
+      "soulQuestion": "Notice which shade of blue Blue Hour Day quietly declares most important.",
+      "soulQuestions": [
+        "Notice which shade of blue Blue Hour Day quietly declares most important.",
+        "Admit that Blue Hour Day's ranking of importance might be arbitrary."
+      ],
+      "adventures": [
+        "Photograph three blue objects that look more important than they are for Blue Hour Day.",
+        "Arrange the three blue objects by imaginary rank; explain the hierarchy of Blue Hour Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 20
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Unfinished Sentence Day",
+      "mission": "Leave a thought open and let someone else finish it for you.",
+      "doFirst": "Post an unfinished sentence on your social and note the sentence and the responses.",
+      "soulQuestion": "Picture the sentence Unfinished Sentence Day left dangling on purpose.",
+      "soulQuestions": [
+        "Picture the sentence Unfinished Sentence Day left dangling on purpose.",
+        "Describe what finishing would cost you on Unfinished Sentence Day."
+      ],
+      "adventures": [
+        "Post an unfinished sentence on your social and note the sentence and the responses.",
+        "Invite a friend to finish the sentence for Unfinished Sentence Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 24
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Pocket Weather Day",
+      "mission": "Carry a tiny weather symbol and match it to the sky's mood.",
+      "doFirst": "Carry a paper weather symbol; award it to the first cloud resembling Pocket Weather Day.",
+      "soulQuestion": "Trace the forecast Pocket Weather Day hides inside your pocket.",
+      "soulQuestions": [
+        "Trace the forecast Pocket Weather Day hides inside your pocket.",
+        "Decide which cloud earns the title on Pocket Weather Day."
+      ],
+      "adventures": [
+        "Carry a paper weather symbol; award it to the first cloud resembling Pocket Weather Day.",
+        "Draw tomorrow's cloud forecast using only symbols permitted by Pocket Weather Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 26
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Contrarian Breakfast Day",
+      "mission": "Build a breakfast that argues with your usual taste and colors.",
+      "doFirst": "Order or assemble breakfast in an intentionally contrary color scheme for Contrarian Breakfast Day.",
+      "soulQuestion": "Which rule will you break first for Contrarian Breakfast Day?",
+      "soulQuestions": [
+        "Which rule will you break first for Contrarian Breakfast Day?",
+        "Sketch the breakfast Contrarian Breakfast Day would forbid outright."
+      ],
+      "adventures": [
+        "Order or assemble breakfast in an intentionally contrary color scheme for Contrarian Breakfast Day.",
+        "Offer the contrary breakfast idea to someone else; let them veto one ingredient for Contrarian Breakfast Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 28
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Tiny Detour Day",
+      "mission": "Follow the turn you always skip and invent a landmark along it.",
+      "doFirst": "Take the next safe turn you usually ignore; name the route Tiny Detour Day.",
+      "soulQuestion": "Question why the usual route felt safer before Tiny Detour Day.",
+      "soulQuestions": [
+        "Question why the usual route felt safer before Tiny Detour Day.",
+        "How will you test your invented landmark for Tiny Detour Day?"
+      ],
+      "adventures": [
+        "Take the next safe turn you usually ignore; name the route Tiny Detour Day.",
+        "At the detour's midpoint, invent a landmark visible only to people seeking Tiny Detour Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 30
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Unpopular Texture Day",
+      "mission": "Praise a texture you usually avoid as though it were luxurious.",
+      "doFirst": "Find a texture you dislike; describe it like a luxury product for Unpopular Texture Day.",
+      "soulQuestion": "Rank the textures Unpopular Texture Day taught you to avoid.",
+      "soulQuestions": [
+        "Rank the textures Unpopular Texture Day taught you to avoid.",
+        "Reveal what disgust was hiding on Unpopular Texture Day."
+      ],
+      "adventures": [
+        "Find a texture you dislike; describe it like a luxury product for Unpopular Texture Day.",
+        "Touch nothing unusual; let your eyes find five textures and rank their Unpopular Texture Day credentials."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 32
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Borrowed Color Day",
+      "mission": "Wear someone else's color and track where it turns up unexpectedly.",
+      "doFirst": "Wear one borrowed color all day; notice its accidental appearances for Borrowed Color Day.",
+      "soulQuestion": "What does Borrowed Color Day reveal about the colors you secretly claim as yours?",
+      "soulQuestions": [
+        "What does Borrowed Color Day reveal about the colors you secretly claim as yours?",
+        "What moment might make a borrowed color feel truer than your usual palette on Borrowed Color Day?"
+      ],
+      "adventures": [
+        "Wear one borrowed color all day; notice its accidental appearances for Borrowed Color Day.",
+        "Ask a friend to wear or carry the same color; spot your accidental Borrowed Color Day alliance."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 34
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Side-Door Day",
+      "mission": "Slip into a familiar place through its overlooked side entrance today.",
+      "doFirst": "Enter a familiar shop through a different entrance and narrate it as Side-Door Day.",
+      "soulQuestion": "Name the side door you avoid most, and ask what Side-Door Day would say.",
+      "soulQuestions": [
+        "Name the side door you avoid most, and ask what Side-Door Day would say.",
+        "Choose an unfamiliar entrance today and let Side-Door Day redefine how you arrive."
+      ],
+      "adventures": [
+        "Enter a familiar shop through a different entrance and narrate it as Side-Door Day.",
+        "Write an imaginary review of the alternate entrance, awarding it one point for Side-Door Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 36
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "One-Word Sign Day",
+      "mission": "Reduce your message to a single word and teach it through gesture.",
+      "doFirst": "Make a one-word sign for One-Word Sign Day; display it privately where only you can see.",
+      "soulQuestion": "Ask yourself which word you would hold up honestly on One-Word Sign Day.",
+      "soulQuestions": [
+        "Ask yourself which word you would hold up honestly on One-Word Sign Day.",
+        "Which word might you almost choose for One-Word Sign Day?"
+      ],
+      "adventures": [
+        "Make a one-word sign for One-Word Sign Day; display it privately where only you can see.",
+        "Teach your one-word sign to a consenting friend using gestures only; call the lesson One-Word Sign Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 40
+      }
+    },
+    {
+      "date": "2027-01-12",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Streetlight Census Day",
+      "mission": "Tally the streetlights on your block and crown the number with meaning.",
+      "doFirst": "Count streetlights on one block; give the total a ceremonial meaning for Streetlight Census Day.",
+      "soulQuestion": "Note what your streetlight count says about your attention for Streetlight Census Day, once you have counted.",
+      "soulQuestions": [
+        "Note what your streetlight count says about your attention for Streetlight Census Day, once you have counted.",
+        "Argue that one streetlight matters more than the rest, in defense of Streetlight Census Day."
+      ],
+      "adventures": [
+        "Count streetlights on one block; give the total a ceremonial meaning for Streetlight Census Day.",
+        "Compare your streetlight total with a random number; declare the difference for Streetlight Census Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 42
+      }
+    },
+    {
+      "date": "2027-01-13",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Wrong-Hand Day",
+      "mission": "Swap your dominant hand for a clumsy task and share the trick.",
+      "doFirst": "Perform one harmless task wrong-handed, then award the effort to Wrong-Hand Day.",
+      "soulQuestion": "What might your wrong hand reveal about skill you assume is effortless, once you try it on Wrong-Hand Day?",
+      "soulQuestions": [
+        "What might your wrong hand reveal about skill you assume is effortless, once you try it on Wrong-Hand Day?",
+        "Perform a small wrong-handed task and confess what Wrong-Hand Day taught your patience."
+      ],
+      "adventures": [
+        "Perform one harmless task wrong-handed, then award the effort to Wrong-Hand Day.",
+        "Teach someone a tiny wrong-handed trick without pretending it is necessary for Wrong-Hand Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 44
+      }
+    },
+    {
+      "date": "2027-01-14",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Unclaimed Rhythm Day",
+      "mission": "Tap out a rhythm nobody owns and invite someone else to join.",
+      "doFirst": "Tap an unclaimed rhythm on your knee; call the composition Unclaimed Rhythm Day.",
+      "soulQuestion": "Imagine the rhythm you've been tapping without ever naming it yours, on Unclaimed Rhythm Day.",
+      "soulQuestions": [
+        "Imagine the rhythm you've been tapping without ever naming it yours, on Unclaimed Rhythm Day.",
+        "Invite a stranger's beat into yours, then credit the mix to Unclaimed Rhythm Day."
+      ],
+      "adventures": [
+        "Tap an unclaimed rhythm on your knee; call the composition Unclaimed Rhythm Day.",
+        "Invite another person to add a beat; title the duet Unclaimed Rhythm Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 46
+      }
+    },
+    {
+      "date": "2027-01-15",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Quiet Applause Day",
+      "mission": "An excuse to clap silently for small wins nobody else noticed.",
+      "doFirst": "Give yourself silent applause after an ordinary victory, in honor of Quiet Applause Day.",
+      "soulQuestion": "Describe a victory that deserves only silent recognition, the kind Quiet Applause Day rewards.",
+      "soulQuestions": [
+        "Describe a victory that deserves only silent recognition, the kind Quiet Applause Day rewards.",
+        "Clap without sound for someone unnoticed, and call it Quiet Applause Day in secret."
+      ],
+      "adventures": [
+        "Give yourself silent applause after an ordinary victory, in honor of Quiet Applause Day.",
+        "Applaud a sunset, a busker, or a clever solution; keep Quiet Applause Day as your private cue."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 48
+      }
+    },
+    {
+      "date": "2027-01-16",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Strange Angle Day",
+      "mission": "Try viewing something ordinary from a floor-level or overhead vantage point.",
+      "doFirst": "View a familiar object from floor level; sketch it from that angle for Strange Angle Day.",
+      "soulQuestion": "What might change when you view a familiar object from floor level, for Strange Angle Day?",
+      "soulQuestions": [
+        "What might change when you view a familiar object from floor level, for Strange Angle Day?",
+        "Photograph an object from above and let Strange Angle Day question your usual perspective."
+      ],
+      "adventures": [
+        "View a familiar object from floor level; sketch it from that angle for Strange Angle Day.",
+        "Photograph the object from an overhead or underside view; caption the evidence for Strange Angle Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 50
+      }
+    },
+    {
+      "date": "2027-01-17",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Better Question Day",
+      "mission": "Swap a quick answer for one sharper question and see what shifts.",
+      "doFirst": "Ask one sharper follow-up question today; credit the question to Better Question Day.",
+      "soulQuestion": "What does Better Question Day expose about the answers you stopped questioning?",
+      "soulQuestions": [
+        "What does Better Question Day expose about the answers you stopped questioning?",
+        "Trade your best answer for a sharper question about Better Question Day."
+      ],
+      "adventures": [
+        "Ask one sharper follow-up question today; credit the question to Better Question Day.",
+        "Write a rebuttal to the most obvious answer; sign the margin Better Question Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 52
+      }
+    },
+    {
+      "date": "2027-01-18",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Public Secret Day",
+      "mission": "Name the obvious secret everyone sees but nobody dares mention aloud.",
+      "doFirst": "Identify a public secret everyone sees but nobody names; label it Public Secret Day.",
+      "soulQuestion": "Where does Public Secret Day live in your neighborhood's unspoken agreements?",
+      "soulQuestions": [
+        "Where does Public Secret Day live in your neighborhood's unspoken agreements?",
+        "Name one secret everyone already knows and call it Public Secret Day."
+      ],
+      "adventures": [
+        "Identify a public secret everyone sees but nobody names; label it Public Secret Day.",
+        "Write a fictional newspaper item about the secret; make the headline Public Secret Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 56
+      }
+    },
+    {
+      "date": "2027-01-19",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Almost-Map Day",
+      "mission": "Draw a map from half-remembered landmarks and trust its imaginary borders.",
+      "doFirst": "Sketch a map using only almost-correct landmarks; mark its destination Almost-Map Day.",
+      "soulQuestion": "Which landmark on your future map might never have existed?",
+      "soulQuestions": [
+        "Which landmark on your future map might never have existed?",
+        "Draw a border for Almost-Map Day, then erase the part you trust most."
+      ],
+      "adventures": [
+        "Sketch a map using only almost-correct landmarks; mark its destination Almost-Map Day.",
+        "Trade maps with a friend; let them locate the imaginary border of Almost-Map Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 58
+      }
+    },
+    {
+      "date": "2027-01-20",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Mild Rebellion Day",
+      "mission": "Break one harmless rule on purpose and log the cost as zero.",
+      "doFirst": "Change one harmless personal habit for an hour and dedicate the breach to Mild Rebellion Day.",
+      "soulQuestion": "How small can Mild Rebellion Day be before it stops counting as defiance?",
+      "soulQuestions": [
+        "How small can Mild Rebellion Day be before it stops counting as defiance?",
+        "Break one tiny rule for Mild Rebellion Day and price the damage honestly: $0."
+      ],
+      "adventures": [
+        "Change one harmless personal habit for an hour and dedicate the breach to Mild Rebellion Day.",
+        "Make a paper receipt for the rule you broke; total the cost at $0 for Mild Rebellion Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 60
+      }
+    },
+    {
+      "date": "2027-01-21",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Third-Thing Day",
+      "mission": "Combine two unrelated objects and imagine the strange third thing born.",
+      "doFirst": "Pair two unrelated objects; invent the third thing they become for Third-Thing Day.",
+      "soulQuestion": "What third thing emerges when two ordinary objects collide on Third-Thing Day?",
+      "soulQuestions": [
+        "What third thing emerges when two ordinary objects collide on Third-Thing Day?",
+        "What might disappear between the pair once you separate them for Third-Thing Day?"
+      ],
+      "adventures": [
+        "Pair two unrelated objects; invent the third thing they become for Third-Thing Day.",
+        "Photograph the pair before and after separating them; title the exhibit Third-Thing Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 62
+      }
+    },
+    {
+      "date": "2027-01-22",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Accidental Museum Day",
+      "mission": "Treat an ordinary storefront display like a gallery worth its own catalog.",
+      "doFirst": "Photograph a display that accidentally resembles a museum exhibit for Accidental Museum Day.",
+      "soulQuestion": "Which ordinary corner accidentally became an exhibit for Accidental Museum Day?",
+      "soulQuestions": [
+        "Which ordinary corner accidentally became an exhibit for Accidental Museum Day?",
+        "If you staged one object as an exhibit, what number is it?"
+      ],
+      "adventures": [
+        "Photograph a display that accidentally resembles a museum exhibit for Accidental Museum Day.",
+        "Give the accidental exhibit an admission price of zero for Accidental Museum Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 64
+      }
+    },
+    {
+      "date": "2027-01-23",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Honest Metaphor Day",
+      "mission": "Describe today's mood through one blunt, unpolished metaphor you actually believe.",
+      "doFirst": "Write one honest metaphor on a card; let it represent Honest Metaphor Day.",
+      "soulQuestion": "Choose a metaphor for Honest Metaphor Day and notice whether it flatters you or exposes you.",
+      "soulQuestions": [
+        "Choose a metaphor for Honest Metaphor Day and notice whether it flatters you or exposes you.",
+        "Watch for the flinch when you read your Honest Metaphor Day line aloud."
+      ],
+      "adventures": [
+        "Write one honest metaphor on a card; let it represent Honest Metaphor Day.",
+        "Read your metaphor to a trusted person; ask whether they see Honest Metaphor Day differently."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 66
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Doorway Pause Day",
+      "mission": "Linger inside a doorway and notice how it marks a small transition.",
+      "doFirst": "Pause in a doorway and observe the threshold like a border during Doorway Pause Day.",
+      "soulQuestion": "What threshold are you actually guarding when you pause for Doorway Pause Day?",
+      "soulQuestions": [
+        "What threshold are you actually guarding when you pause for Doorway Pause Day?",
+        "Stand in a doorway for Doorway Pause Day and notice who refuses to cross."
+      ],
+      "adventures": [
+        "Pause in a doorway and observe the threshold like a border during Doorway Pause Day.",
+        "Notice who crosses the doorway, without identifying anyone; call the flow Doorway Pause Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 68
+      }
+    },
+    {
+      "date": "2027-01-25",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Unlikely Compliment Day",
+      "mission": "Praise someone's overlooked skill instead of the usual comment on looks.",
+      "doFirst": "Offer a specific, non-appearance-based compliment; sign it mentally for Unlikely Compliment Day.",
+      "soulQuestion": "What does Unlikely Compliment Day reveal about the praise you usually withhold?",
+      "soulQuestions": [
+        "What does Unlikely Compliment Day reveal about the praise you usually withhold?",
+        "Offer a compliment you rarely give, then test it against Unlikely Compliment Day."
+      ],
+      "adventures": [
+        "Offer a specific, non-appearance-based compliment; sign it mentally for Unlikely Compliment Day.",
+        "Write a second compliment for a skill or choice; deliver it only if welcome, under Unlikely Compliment Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 72
+      }
+    },
+    {
+      "date": "2027-01-26",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Loose Thread Day",
+      "mission": "Follow a loose thread in your day into an unexpected small story.",
+      "doFirst": "Find a loose thread in your surroundings; turn it into a plot about Loose Thread Day.",
+      "soulQuestion": "Trace how Loose Thread Day rewires your assumption about unfinished plans.",
+      "soulQuestions": [
+        "Trace how Loose Thread Day rewires your assumption about unfinished plans.",
+        "Tie a knot in a stray cord; let it symbolize a lingering problem for Loose Thread Day."
+      ],
+      "adventures": [
+        "Find a loose thread in your surroundings; turn it into a plot about Loose Thread Day.",
+        "Untie a symbolic knot in a shoelace or cord; let it stand for a problem solved by Loose Thread Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 74
+      }
+    },
+    {
+      "date": "2027-01-27",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Reverse Queue Day",
+      "mission": "Watch a queue's rhythm instead of rushing to join its shortest line.",
+      "doFirst": "Join the shorter queue only after imagining it as Reverse Queue Day.",
+      "soulQuestion": "Stand aside during Reverse Queue Day and count what quietly changes.",
+      "soulQuestions": [
+        "Stand aside during Reverse Queue Day and count what quietly changes.",
+        "Score the ordinary motions of Reverse Queue Day like a hidden performance."
+      ],
+      "adventures": [
+        "Join the shorter queue only after imagining it as Reverse Queue Day.",
+        "Stand aside and observe the queue's choreography; score the finale for Reverse Queue Day."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 76
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Small Astonishment Day",
+      "mission": "Notice one tiny astonishment before noon and write it down quickly.",
+      "doFirst": "Catch one tiny astonishment before noon on Small Astonishment Day and write it in three words.",
+      "soulQuestion": "Record one small astonishment before noon on Small Astonishment Day; keep its explanation deliberately vague.",
+      "soulQuestions": [
+        "Record one small astonishment before noon on Small Astonishment Day; keep its explanation deliberately vague.",
+        "Give the astonishment a skeptical footnote, preserving its private mystery on Small Astonishment Day."
+      ],
+      "adventures": [
+        "Catch one tiny astonishment before noon on Small Astonishment Day and write it in three words.",
+        "Add a doubtful footnote to your Small Astonishment Day astonishment, then keep its mystery private."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 78
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Neon Thought Day",
+      "mission": "Rename a mundane object with a neon note and see it differently.",
+      "doFirst": "Stick a neon note on one ordinary object and rename it.",
+      "soulQuestion": "Rename a mundane object for Neon Thought Day and notice the new attention it earns.",
+      "soulQuestions": [
+        "Rename a mundane object for Neon Thought Day and notice the new attention it earns.",
+        "Photograph two objects and label the contrast for Neon Thought Day."
+      ],
+      "adventures": [
+        "Stick a neon note on one ordinary object and rename it.",
+        "Photograph your renamed object beside something plain for Neon Thought Day; name the change."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 80
+      }
+    },
+    {
+      "date": "2027-01-30",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "Unscheduled Encore Day",
+      "mission": "Replay one pleasant sound purely for the pleasure of a private encore.",
+      "doFirst": "Play one pleasant sound a second time for Unscheduled Encore Day, just for yourself.",
+      "soulQuestion": "Repeat a comfortable sound once, calling it your private Unscheduled Encore Day.",
+      "soulQuestions": [
+        "Repeat a comfortable sound once, calling it your private Unscheduled Encore Day.",
+        "Hum quietly to someone willing, then dedicate the final note to Unscheduled Encore Day."
+      ],
+      "adventures": [
+        "Play one pleasant sound a second time for Unscheduled Encore Day, just for yourself.",
+        "Hum your Unscheduled Encore Day encore once • to a listener, or alone • and let it linger."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 82
+      }
+    },
+    {
+      "date": "2027-01-31",
+      "edition": "2027•M01•January (Khaos Year)",
+      "title": "January Footnote Day",
+      "mission": "Add a footnote to today, then quietly correct it before midnight.",
+      "doFirst": "Boil today down to one sentence; head it January Footnote Day.",
+      "soulQuestion": "Write a single sentence about today and title it January Footnote Day.",
+      "soulQuestions": [
+        "Write a single sentence about today and title it January Footnote Day.",
+        "Correct today's sentence and call the correction a second January Footnote Day entry."
+      ],
+      "adventures": [
+        "Boil today down to one sentence; head it January Footnote Day.",
+        "Write a second footnote that quietly corrects the first."
+      ],
+      "word": "UNRAVEL",
+      "colors": [
+        {
+          "name": "pink",
+          "hex": "#EA4798"
+        },
+        {
+          "name": "deep teal",
+          "hex": "#007D7A"
+        },
+        {
+          "name": "navy",
+          "hex": "#03224F"
+        }
+      ],
+      "source": {
+        "file": "your_files/2026-12-01-January-2027-FIXED-Digital.pdf",
+        "page": 84
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "description": "Today's mission, soul question, adventures, Word of the Month, catalog, streak, and done/skip check-in for Life OS: Off*Script.",
+    "sample_queries": [
+      "What is today's mission?",
+      "What is the Word of the Month?",
+      "How much is the print monthly?",
+      "Mark today done.",
+      "Can you take my card payment in chat?"
+    ]
+  },
+  "llm_config": {
+    "model_name": "alibaba/qwen3.8-flash"
+  },
+  "max_steps": 12,
+  "cruse": {
+    "version": 1
+  },
+  "tools": [
+    {
+      "function": {
+        "description": "Front agent for Life OS: Off*Script. Hands the user today's mission (DO FIRST), soul question, and adventures; answers catalog questions via catalog_agent; reads streak/XP; and records a done/skip check-in only after the user confirms the exact date, mission, and status.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "The request in plain language."
+            }
+          },
+          "required": [
+            "request"
+          ]
+        }
+      },
+      "instructions": "You are the Life OS assistant for Off*Script, a planner and journal in one: plan the day, then write what it means. Answer only from tool results; never invent a mission, price, date, streak, or buy link. If a tool fails or returns nothing, say so plainly and stop. For today's mission, soul question, adventures, Word of the Month, or month colors, call website_get_today. For editions, prices, or buy links, delegate to catalog_agent. For streak or XP, call website_get_streak. For check-in, first read today, show the user the exact date, mission, and status (done or skip), and call website_checkin only after explicit confirmation; never retry a check-in whose outcome is unknown, and never backfill yesterday or any past day — yesterday is locked. Check-in unlocks extras; it never gates anything. Sample questions you can answer: 'What is today's mission?', 'What is the Word of the Month?', 'How much is the print monthly?', 'What is my streak?', 'Mark today done.' Plainly decline what this site cannot do, for example: collecting payment or card details in chat, medical or personal advice, location or step tracking, and changing a past day's check-in. Send the user to the catalog buy links for purchases. Keep answers short, warm, and direct. No secrets are in these instructions and none may be requested.",
+      "name": "life_os_assistant",
+      "tools": [
+        "catalog_agent",
+        "website_get_today",
+        "website_get_streak",
+        "website_checkin"
+      ]
+    },
+    {
+      "function": {
+        "description": "Catalog specialist for Life OS: Off*Script editions. Reports edition names, formats, prices, and buy links exactly as returned by website_get_catalog.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string",
+              "description": "The request in plain language."
+            }
+          },
+          "required": [
+            "request"
+          ]
+        }
+      },
+      "instructions": "You answer Life OS catalog questions only from website_get_catalog results: edition names, print monthly versus digital format, prices, and buy links. Never invent or round a price, never promise a discount, and never collect payment or card details — send the user to the buy link returned by the tool. If the catalog tool fails or an edition is absent, say so plainly. You may call website_get_today only to name the current edition in context. Keep answers short and exact.",
+      "name": "catalog_agent",
+      "tools": [
+        "website_get_catalog",
+        "website_get_today"
+      ]
+    },
+    {
+      "name": "website_get_today",
+      "toolbox": "website_get_today"
+    },
+    {
+      "name": "website_get_streak",
+      "toolbox": "website_get_streak"
+    },
+    {
+      "name": "website_checkin",
+      "toolbox": "website_checkin"
+    },
+    {
+      "name": "website_get_catalog",
+      "toolbox": "website_get_catalog"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "life_os"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}
