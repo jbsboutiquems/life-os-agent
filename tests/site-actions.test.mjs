@@ -40,10 +40,10 @@ test("every action is defined once with a website_ tool name and an effect", () 
   const checkin = ACTION_DEFINITIONS.find((d) => d.name === "checkin");
   assert.equal(checkin.effect, "irreversible");
   assert.equal(checkin.requiresConfirmation, true);
-  // Only public reads are shared with peer sites.
+  // Shared reads (Amber Dec 14 2026): today, catalog, streak. Check-in never shared.
   assert.deepEqual(
     ACTION_DEFINITIONS.filter((d) => d.shared).map((d) => d.name),
-    ["get_today", "get_catalog"],
+    ["get_today", "get_catalog", "get_streak"],
   );
 });
 

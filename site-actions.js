@@ -2,7 +2,7 @@
 //
 // Each action is registered with the browser runtime as a `website_<action>`
 // tool. Reads are safe to share with peer sites only where `shared: true`;
-// streak and check-in are never shared cross-site. Check-in is a write and
+// get_today, get_catalog and get_streak are shared read-only cross-site (Amber, Dec 14 2026); check-in is never shared. Check-in is a write and
 // is treated as irreversible for confirmation-dialog purposes: the caller
 // must show the exact date/mission/status and pass `confirmed: true`, a
 // read-only pre-check refuses a conflicting existing check-in, and a write
@@ -50,7 +50,7 @@ export const ACTION_DEFINITIONS = [
     name: "get_streak",
     tool: "website_get_streak",
     effect: "read",
-    shared: false,
+    shared: true,
     purpose:
       "Get the current check-in streak and XP for an anonymous user token.",
     inputSchema: {
