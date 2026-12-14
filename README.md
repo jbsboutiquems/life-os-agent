@@ -6,7 +6,15 @@ Life OS: Off*Script is a planner and journal in one — plan the day, then write
 
 ## Status
 
-**Pre-build.** Scoped December 14, 2026. Build starts December 19, 2026. Entry for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (deadline January 11, 2027). The agent layer is new work, created after November 11, 2026.
+**Building.** Scoped December 14, 2026; build started December 14, 2026 (moved up — the Horizon freeze applies only to The OS world, not to this project). Entry for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (deadline January 11, 2027). The agent layer is new work, created after November 11, 2026.
+
+## Timeline
+
+- **Dec 14–18, 2026:** Core endpoint — daily content to JSON, `/api/today` + `/api/catalog`, check-in + streak with anonymous token
+- **Dec 19–26, 2026:** Agentic layer — manifest + runtime + site actions + assistant section; spec validator; test with own LLM key
+- **Jan 3–8, 2027:** Screenshots + submission description draft
+- **Jan 9–10, 2027:** Demo video (<2 min, Amber narrating); submit by Jan 10, a day early
+- **Jan 11, 2027, 10:00 AM CST:** Open Agentic Web deadline; site stays live until Jan 18, 5 PM PT
 
 ## Concept
 

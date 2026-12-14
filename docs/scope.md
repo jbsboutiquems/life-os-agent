@@ -1,6 +1,6 @@
 # Agent-Readable Life OS — Scope (Project 1: Open Agentic Web)
 
-Scoped December 14, 2026. Pre-build; build starts after December 18, 2026.
+Scoped December 14, 2026. Build started December 14, 2026 (moved up by Amber's call Dec 14 — the Horizon freeze applies only to The OS world, not to this project).
 
 ## The idea in one line
 Any agent can read Life OS and hand the user today's mission — and take back "done / skip" intent — without the user opening the app.
@@ -80,3 +80,10 @@ One front agent default (skill guidance); add specialist only if needed.
 - [ ] Screenshots + text description + <2-min YouTube demo, Amber narrating
 - [ ] State agent layer new after Nov 11, 2026
 
+## Timeline (builds start Dec 14, 2026)
+Amber's call Dec 14: builds move up to now. The Horizon freeze (to Dec 18, 3 PM CST) applies only to The OS world — it does not hold this project.
+- **Dec 14–18:** Core endpoint: extract Dec/Jan daily content to JSON, `/api/today` + `/api/catalog` live on Vercel; check-in + streak with anonymous token.
+- **Dec 19–26:** Agentic layer: manifest + runtime + actions.json + assistant section; run spec validator; test with own LLM key.
+- **Jan 3–8:** Agentic screenshots + description draft.
+- **Jan 9–10:** Amber records <2-min demo video (her voice). Submit Agentic Web by Jan 10, day early.
+- **Jan 11, 10 AM CST:** Agentic deadline. **Jan 18:** Agentic site-live obligation ends (5 PM PT).
